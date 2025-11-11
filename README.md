@@ -24,11 +24,11 @@ A basic website for a trading company, designed with a professional layout.
 ---
 
 ### 🌱 Currently Exploring  
--Frontend development using HTML, CSS, and JavaScript
--Backend basics with PHP and MySQL
--Market research and business analysis
--Digital marketing and online brand promotion
--E-commerce management and customer outreach
+- Frontend development using **HTML, CSS, and JavaScript**  
+- Backend basics with **PHP and MySQL**  
+- Market research and business analysis  
+- Digital marketing and online brand promotion  
+- E-commerce management and customer outreach  
 - Content writing & digital marketing  
 - Team coordination & project management  
 - Frontend design & responsive layouts  
